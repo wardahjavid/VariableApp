@@ -5,6 +5,7 @@ public class Reciept {
         String itemName = "watermelons";
         double itemPrice = 10.75;
         int itemQuantity = 6;
-        System.out.println("You bought " + itemQuantity + " " + itemName + " for" + " $" + itemPrice + ".");
+        double total = itemPrice * itemQuantity;
+        System.out.println("You bought " + itemQuantity + " " + itemName + " for" + " $" + total + ".");
     }
 }
