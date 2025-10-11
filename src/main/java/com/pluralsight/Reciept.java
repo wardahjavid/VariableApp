@@ -2,7 +2,7 @@ package com.pluralsight;
 
 public class Reciept {
     public static void main(String[] args) {
-        String itemName = "watermelons";
+        String itemName = "Watermelons";
         double itemPrice = 10.75;
         int itemQuantity = 6;
         double total = itemPrice * itemQuantity;

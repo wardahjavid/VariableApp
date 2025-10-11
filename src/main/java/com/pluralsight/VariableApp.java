@@ -14,7 +14,7 @@ public class VariableApp {
         boolean pet = true;
         System.out.println("Do I have pets? The answer is " + pet + ".");
 
-        String ready = "Sabah el kheir!";
+        String ready = "Sabah el khair!";
         System.out.println(ready);
 
         int daysOfWeek = 7;
